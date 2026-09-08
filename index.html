@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ValliX — Srivalli's cybersecurity and AI portfolio.">
+  <title>ValliX | Srivalli — Cybersecurity × AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="cursor-glow"></div>
+  <div class="grid-bg"></div>
+  <div class="noise"></div>
+
+  <header class="nav">
+    <a class="brand" href="#home" aria-label="ValliX home">
+      <span class="brand-mark">V</span><span>Valli<span class="accent">X</span></span>
+    </a>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#certifications">Certs</a>
+      <a href="#challenge">CTF</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">☼</button>
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> CSE-CS • 2ND YEAR • VIGNAN UNIVERSITY</div>
+        <h1>Hi, I'm <span class="gradient-text">Srivalli.</span></h1>
+        <h2><span id="typing"></span><span class="caret">|</span></h2>
+        <p class="hero-text">
+          I’m a cybersecurity-focused computer science student exploring ethical hacking,
+          SOC fundamentals, Linux, Python and AI — while turning curiosity into practical projects.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#about">Explore ValliX <span>↗</span></a>
+          <a class="btn ghost" href="mailto:srivalliraothanneeru@gmail.com">Let's connect</a>
+        </div>
+        <div class="quick-stats">
+          <div><strong>9.13</strong><span>CGPA</span></div>
+          <div><strong>4th</strong><span>HackVerse 2.0</span></div>
+          <div><strong>4</strong><span>Certifications</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbital orbital-1"></div>
+        <div class="orbital orbital-2"></div>
+        <div class="orbit-dot"></div>
+        <div class="profile-card glass">
+          <div class="profile-top">
+            <span class="status"><i></i> available to learn</span>
+            <span class="mono">VALLIX_01</span>
+          </div>
+          <div class="profile-image-wrap">
+            <img src="assets/profile.jpg" alt="Srivalli profile portrait">
+            <div class="scanline"></div>
+          </div>
+          <div class="profile-bottom">
+            <div><small>IDENTITY</small><strong>THANNEERU SRIVALLI</strong></div>
+            <div class="shield">⌁</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="two-col">
+        <div>
+          <h2 class="section-title">Curious mind.<br><span class="gradient-text">Security mindset.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I’m <b>Thanneeru Srivalli</b>, a second-year B.Tech CSE-CS student at Vignan University.
+            My interests sit at the intersection of <b>cybersecurity and AI</b>, especially ethical hacking,
+            security fundamentals, SOC concepts and practical automation with Python.
+          </p>
+          <p>
+            I’m currently researching ideas for my first major projects and building the foundation
+            needed to turn those ideas into useful, secure solutions. I enjoy learning by experimenting,
+            solving problems with a team and taking initiative beyond the classroom.
+          </p>
+          <div class="mini-terminal glass">
+            <div class="terminal-head"><span></span><span></span><span></span><b>srivalli@vallix:~</b></div>
+            <div class="terminal-body">
+              <div><span class="green">srivalli@vallix</span>:~$ whoami</div>
+              <div class="terminal-output">CSE-CS student • cybersecurity × AI explorer</div>
+              <div><span class="green">srivalli@vallix</span>:~$ mission</div>
+              <div class="terminal-output">learn → build → secure → repeat</div>
+              <div><span class="green">srivalli@vallix</span>:~$ <span class="blink">_</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-label">02 / SKILLS</div>
+      <div class="section-heading-row">
+        <div>
+          <h2 class="section-title">My <span class="gradient-text">toolkit.</span></h2>
+          <p class="muted">A growing stack built around security, code and AI.</p>
+        </div>
+        <div class="skill-filter">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="code">Code</button>
+          <button class="filter" data-filter="security">Security</button>
+          <button class="filter" data-filter="tools">Tools</button>
+        </div>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass" data-type="code"><span class="skill-icon">{ }</span><h3>Programming</h3><p>C • Python • Java • SQL</p><div class="chips"><span>C</span><span>Python</span><span>Java</span><span>SQL</span></div></article>
+        <article class="skill-card glass" data-type="code"><span class="skill-icon">⌁</span><h3>Data & Python</h3><p>Python ecosystem for analysis and automation.</p><div class="chips"><span>Pandas</span><span>NumPy</span></div></article>
+        <article class="skill-card glass" data-type="security"><span class="skill-icon">◈</span><h3>Cybersecurity</h3><p>Information security & cybersecurity fundamentals.</p><div class="chips"><span>InfoSec</span><span>Cyber Basics</span><span>Ethical Hacking</span></div></article>
+        <article class="skill-card glass" data-type="security"><span class="skill-icon">⌘</span><h3>Linux & Security</h3><p>Linux basics and Python for cybersecurity.</p><div class="chips"><span>Linux</span><span>Python Security</span></div></article>
+        <article class="skill-card glass" data-type="tools"><span class="skill-icon">▣</span><h3>Tools</h3><p>Comfortable with developer and security environments.</p><div class="chips"><span>Kali Linux</span><span>GitHub</span><span>VS Code</span><span>Terminal</span></div></article>
+        <article class="skill-card glass" data-type="tools"><span class="skill-icon">✦</span><h3>AI & Prompting</h3><p>Exploring generative AI and prompt engineering.</p><div class="chips"><span>Prompt Engineering</span><span>Gen AI</span></div></article>
+      </div>
+      <div class="soft-skills">
+        <span>Problem Solving</span><span>Communication</span><span>Teamwork</span><span>Leadership</span><span>Time Management</span><span>Adaptability</span>
+      </div>
+    </section>
+
+    <section id="journey" class="section">
+      <div class="section-label">03 / JOURNEY</div>
+      <div class="two-col">
+        <div>
+          <h2 class="section-title">Learning in<br><span class="gradient-text">public.</span></h2>
+          <p class="muted">Not everything has to be finished to be worth showing. This is the path I'm building.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="year">2025</span><div><h3>Cybersecurity Foundations</h3><p>Completed cybersecurity learning and Microsoft-recognised SOAR — AI to be Aware skill competency.</p></div>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2026</span><div><h3>AI + Prompt Engineering</h3><p>Completed AI for All and Introduction to Prompt Engineering, while exploring how AI can support security workflows.</p></div>
+          </div>
+          <div class="timeline-item highlight">
+            <span class="year">NOW</span><div><h3>Research → First Projects</h3><p>Currently researching project ideas around cybersecurity and AI, preparing to build practical portfolio projects.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section">
+      <div class="section-label">04 / HIGHLIGHTS</div>
+      <div class="achievement-grid">
+        <article class="achievement glass"><div class="big">04</div><h3>HackVerse 2.0</h3><p>Placed <b>4th</b> in a college hackathon.</p></article>
+        <article class="achievement glass"><div class="big">IITB</div><h3>E-Cell Campus Ambassador</h3><p>Selected as an E-Cell IIT Bombay Campus Ambassador.</p></article>
+        <article class="achievement glass"><div class="big">GOOG</div><h3>ZAP Chess Ambassador</h3><p>Selected as a ZAP Chess powered by Google Campus Ambassador.</p></article>
+        <article class="achievement glass"><div class="big">9.7</div><h3>Academic Foundation</h3><p>10th: 9.7 CGPA • 12th: 97.9%</p></article>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="section-label">05 / CERTIFICATIONS</div>
+      <div class="section-heading-row">
+        <div><h2 class="section-title">Proof of <span class="gradient-text">learning.</span></h2></div>
+        <span class="cert-count">04 VERIFIED/COMPLETED</span>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card glass" data-cert="assets/ai-for-all.jpg"><img src="assets/ai-for-all.jpg" alt="AI for All certificate"><div><span>2026</span><h3>AI for All</h3><p>Intel Technology India • Skill India Digital Hub</p></div><button>View certificate ↗</button></article>
+        <article class="cert-card glass" data-cert="assets/prompt-engineering.jpg"><img src="assets/prompt-engineering.jpg" alt="Introduction to Prompt Engineering certificate"><div><span>2026</span><h3>Introduction to Prompt Engineering</h3><p>Simplilearn SkillUp</p></div><button>View certificate ↗</button></article>
+        <article class="cert-card glass" data-cert="assets/cybersecurity.jpg"><img src="assets/cybersecurity.jpg" alt="Cybersecurity certificate"><div><span>2025</span><h3>Cybersecurity</h3><p>Tech Mahindra Foundation • Skill India Digital Hub</p></div><button>View certificate ↗</button></article>
+        <article class="cert-card glass" data-cert="assets/soar-ai.jpg"><img src="assets/soar-ai.jpg" alt="SOAR - AI to be Aware certificate"><div><span>2025</span><h3>SOAR — AI to be Aware</h3><p>Microsoft • Skill India</p></div><button>View certificate ↗</button></article>
+      </div>
+    </section>
+
+    <section id="challenge" class="section challenge-section">
+      <div class="section-label">06 / CAN YOU HACK ME?</div>
+      <div class="challenge-wrap glass">
+        <div class="challenge-intro">
+          <span class="terminal-tag">SAFE • LOCAL • BEGINNER</span>
+          <h2 class="section-title">Can You <span class="gradient-text">Hack Me?</span></h2>
+          <p>A harmless mini CTF. Find the hidden flag, decode the message and inspect intentionally fake code. No real systems, no real vulnerabilities.</p>
+          <div class="challenge-progress"><span id="progressBar"></span></div>
+          <small id="progressText">0 / 3 challenges solved</small>
+        </div>
+
+        <div class="challenge-card">
+          <div class="challenge-tabs">
+            <button class="ctf-tab active" data-tab="flag">01 Hidden Flag</button>
+            <button class="ctf-tab" data-tab="decode">02 Decode</button>
+            <button class="ctf-tab" data-tab="code">03 Fake Vulnerability</button>
+          </div>
+
+          <div class="ctf-panel active" id="tab-flag">
+            <p>Hint: the flag is hidden in this harmless HTML comment.</p>
+            <!-- VALLIX{curiosity_is_a_superpower} -->
+            <input id="flagInput" placeholder="Enter flag..." autocomplete="off">
+            <button class="btn primary check-btn" onclick="checkFlag()">Submit flag</button>
+            <p class="result" id="flagResult"></p>
+          </div>
+
+          <div class="ctf-panel" id="tab-decode">
+            <p>Decode this Base64 message:</p>
+            <code>V2VsY29tZSB0byBWYWxsaVgu</code>
+            <input id="decodeInput" placeholder="Decoded message..." autocomplete="off">
+            <button class="btn primary check-btn" onclick="checkDecode()">Decode</button>
+            <p class="result" id="decodeResult"></p>
+          </div>
+
+          <div class="ctf-panel" id="tab-code">
+            <p>Which line contains the <b>fake</b> security mistake?</p>
+            <pre><code>01  const username = "srivalli";
+02  const isAdmin = false;
+03  if (username === "srivalli") {
+04      showAdminPanel();
+05  }</code></pre>
+            <div class="answer-row">
+              <button onclick="checkCode(2)">Line 02</button>
+              <button onclick="checkCode(3)">Line 03</button>
+              <button onclick="checkCode(4)">Line 04</button>
+            </div>
+            <p class="result" id="codeResult"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-label">07 / CONTACT</div>
+      <div class="contact-card glass">
+        <div>
+          <p class="eyebrow">OPEN TO LEARNING • COLLABORATION • OPPORTUNITIES</p>
+          <h2 class="section-title">Let's build something<br><span class="gradient-text">secure & smart.</span></h2>
+          <p class="muted">Have an idea, project, internship opportunity or simply want to talk tech?</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:srivalliraothanneeru@gmail.com">✉ Email <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/srivalli-thanneeru" target="_blank" rel="noopener">in LinkedIn <span>↗</span></a>
+          <a href="https://github.com/srivalliraothanneeru-blip" target="_blank" rel="noopener">◖ GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><b>Valli<span class="accent">X</span></b> • Srivalli's digital space</div>
+    <div>Visitors: <span id="visitorCount">1</span></div>
+    <div>© 2026 Srivalli</div>
+  </footer>
+
+  <div class="modal" id="certModal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">×</button>
+      <img id="modalImage" src="" alt="Certificate preview">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
